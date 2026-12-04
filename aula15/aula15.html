@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>placar</title>
+    <link rel="stylesheet" href="aula15.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="estadio">
+        <div class="placar">
+            <div class="placar-topo">
+                <span>ESTÁDIO MORUMBIS</span>
+                <span class="ao-vivo"><span></span> AO VIVO</span>
+            </div>
+
+            <div class="times">
+                <section class="visitante">
+                    <h1>Contador de jogo</h1>
+                    <h2>time visitante</h2>
+                    <span id="titulo" class="titulo">0</span>
+                    <div class="botoes">
+                        <button onclick="aumentarContador()">+gol</button>
+                        <button onclick="diminuirContador()">-gol</button>
+                    </div>
+                </section>
+
+                <div class="separador" aria-hidden="true">:</div>
+
+                <section class="mandante">
+                    <h1>Contador de jogo</h1>
+                    <h2>time mandante</h2>
+                    <span id="tatu" class="tatu">0</span>
+                    <div class="botoes">
+                        <button onclick="aumentarPlacar()">+gol</button>
+                        <button onclick="diminuirPlacar()">-gol</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
